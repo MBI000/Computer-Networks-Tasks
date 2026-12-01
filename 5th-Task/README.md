@@ -1,4 +1,4 @@
-# 5th Task – Switch Security: VLANs, Port Security and Unused-Port Hardening (Cisco Packet Tracer)
+# 5th Task:Switch Security:VLANs,Port Security and Unused-Port Hardening 
 
 ## Objective
 Build a single-subnet LAN and then **harden the access switch (S1)** against unauthorized devices:
